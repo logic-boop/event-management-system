@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Events | EventSys</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../styling/events.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <div class="container header-flex">
+            <h1 class="logo">EventSys</h1>
+
+            <nav class="nav" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="events.html" class="active">Events</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html" class="btn-outline">Login</a>
+                <a href="signup.html" class="btn-primary">Sign Up</a>
+            </nav>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <div class="container fade-in">
+            <h2>Explore Upcoming Events</h2>
+            <p>Find conferences, concerts, workshops, and more — all in one place.</p>
+        </div>
+    </section>
+
+    <!-- ================= FILTER BAR ================= -->
+    <section class="filters fade-in">
+        <div class="container filter-grid">
+            <input type="text" placeholder="Search events...">
+            <select>
+                <option>All Categories</option>
+                <option>Technology</option>
+                <option>Music</option>
+                <option>Business</option>
+                <option>Sports</option>
+            </select>
+            <input type="date">
+            <button class="btn-primary">Apply</button>
+        </div>
+    </section>
+
+    <!-- ================= EVENTS GRID ================= -->
+    <section class="events">
+        <div class="container events-grid">
+
+            <!-- Event Card -->
+            <article class="event-card fade-in">
+                <img src="https://via.placeholder.com/400x220" alt="Event image">
+                <div class="event-body">
+                    <span class="tag">Technology</span>
+                    <h3>Tech Conference 2025</h3>
+                    <p class="meta">March 15, 2025 • Lagos</p>
+                    <p class="desc">
+                        A premier technology conference featuring industry leaders and innovators.
+                    </p>
+                    <a href="event-details.html" class="btn-secondary">View Details</a>
+                </div>
+            </article>
+
+            <article class="event-card fade-in">
+                <img src="https://via.placeholder.com/400x220" alt="Event image">
+                <div class="event-body">
+                    <span class="tag">Music</span>
+                    <h3>Live Music Festival</h3>
+                    <p class="meta">April 2, 2025 • Abuja</p>
+                    <p class="desc">
+                        Enjoy electrifying performances from top local and international artists.
+                    </p>
+                    <a href="event-details.html" class="btn-secondary">View Details</a>
+                </div>
+            </article>
+
+            <article class="event-card fade-in">
+                <img src="https://via.placeholder.com/400x220" alt="Event image">
+                <div class="event-body">
+                    <span class="tag">Business</span>
+                    <h3>Startup Growth Summit</h3>
+                    <p class="meta">May 10, 2025 • Online</p>
+                    <p class="desc">
+                        Learn proven strategies to scale your startup and attract investors.
+                    </p>
+                    <a href="event-details.html" class="btn-secondary">View Details</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-flex">
+            <p>© 2025 EventSys. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../javascript/events.js"></script>
+</body>
+
+</html>

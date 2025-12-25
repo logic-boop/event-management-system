@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile | EventHub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../styling/profile.css">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>My Profile</h1>
+        <a href="user-dashboard.html" class="back-btn">← Back</a>
+    </header>
+
+    <main class="profile-container fade-in">
+
+        <!-- PROFILE CARD -->
+        <section class="profile-card">
+
+            <!-- AVATAR -->
+            <div class="avatar-section">
+                <img src="https://via.placeholder.com/140" alt="Avatar" id="avatarPreview">
+                <label class="upload-btn">
+                    Change Photo
+                    <input type="file" id="avatarInput" accept="image/*" hidden>
+                </label>
+            </div>
+
+            <!-- PROFILE FORM -->
+            <form id="profileForm">
+
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="fullName" value="John Doe" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" id="email" value="john@example.com" disabled>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" id="phone" placeholder="+234 800 000 0000">
+                </div>
+
+                <div class="form-group">
+                    <label>Account Type</label>
+                    <input type="text" value="Event Organizer" disabled>
+                </div>
+
+                <button type="submit" class="save-btn">Save Changes</button>
+                <p class="feedback" id="profileFeedback"></p>
+            </form>
+
+        </section>
+
+        <!-- SECURITY CARD -->
+        <section class="security-card">
+            <h2>Change Password</h2>
+
+            <form id="passwordForm">
+                <div class="form-group">
+                    <label>Current Password</label>
+                    <input type="password" id="currentPassword" required>
+                </div>
+
+                <div class="form-group">
+                    <label>New Password</label>
+                    <input type="password" id="newPassword" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Confirm New Password</label>
+                    <input type="password" id="confirmPassword" required>
+                </div>
+
+                <button type="submit" class="password-btn">Update Password</button>
+                <p class="feedback" id="passwordFeedback"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="../javascript/profile.js"></script>
+    <!-- <script src="../javascript/auth.js"></script> -->
+
+</body>
+
+</html>

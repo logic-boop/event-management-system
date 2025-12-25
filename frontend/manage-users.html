@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Manage Users | EventHub Admin</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../styling/manage-users.css" />
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <h2 class="brand">EventHub</h2>
+        <nav>
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="manage-users.html" class="active">Manage Users</a>
+            <a href="manage-organizers.html">Manage Organizers</a>
+            <a href="manage-events.html">Manage Events</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="logout.html" class="logout">Logout</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+        <!-- TOP BAR -->
+        <header class="topbar">
+            <button id="menuBtn" class="menu-btn">☰</button>
+            <h1>Manage Users</h1>
+            <span class="admin-label">Admin</span>
+        </header>
+
+        <!-- CONTROLS -->
+        <section class="controls">
+            <input type="text" id="searchInput" placeholder="Search users..." />
+            <select id="filterRole">
+                <option value="all">All Roles</option>
+                <option value="user">User</option>
+                <option value="organizer">Organizer</option>
+            </select>
+        </section>
+
+        <!-- USERS TABLE -->
+        <section class="table-section fade-in">
+            <table>
+                <thead>
+                    <tr>
+                        <th>User</th>
+                        <th>Email</th>
+                        <th>Role</th>
+                        <th>Status</th>
+                        <th>Registered</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="userTable">
+                    <tr>
+                        <td>
+                            <div class="user-info">
+                                <img src="https://via.placeholder.com/40">
+                                <span>John Doe</span>
+                            </div>
+                        </td>
+                        <td>john@example.com</td>
+                        <td>User</td>
+                        <td class="active">Active</td>
+                        <td>2025-01-12</td>
+                        <td>
+                            <button class="view">View</button>
+                            <button class="block">Block</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <div class="user-info">
+                                <img src="https://via.placeholder.com/40">
+                                <span>Mary Smith</span>
+                            </div>
+                        </td>
+                        <td>mary@example.com</td>
+                        <td>Organizer</td>
+                        <td class="blocked">Blocked</td>
+                        <td>2025-02-03</td>
+                        <td>
+                            <button class="view">View</button>
+                            <button class="unblock">Unblock</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <!-- JS -->
+    <script src="../javascript/manage-users.js"></script>
+</body>
+
+</html>

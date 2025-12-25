@@ -1,0 +1,219 @@
+/* ====== 1. VARIABLES & DASHBOARD BASE ====== */
+:root {
+    --primary: #bb3e7d;
+    --secondary: #2c1c1c;
+    --sidebar-w: 260px;
+    --white: #ffffff;
+    --light-bg: #f4f7f6;
+    --success: #10b981;
+    --warning: #f59e0b;
+    --gray: #64748b;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: var(--light-bg);
+    display: flex;
+    min-height: 100vh;
+    color: var(--secondary);
+}
+
+/* ====== 2. SIDEBAR ====== */
+.sidebar {
+    width: var(--sidebar-w);
+    background: var(--secondary);
+    color: white;
+    padding: 30px 20px;
+    position: fixed;
+    height: 100vh;
+    left: 0;
+    top: 0;
+    z-index: 1000;
+}
+
+.brand {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.side-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.side-nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 10px;
+    transition: var(--transition);
+    font-size: 0.95rem;
+}
+
+.side-nav a:hover,
+.side-nav a.active {
+    background: var(--primary);
+    color: white;
+}
+
+.logout {
+    margin-top: auto;
+    color: #f87171 !important;
+}
+
+/* ====== 3. MAIN CONTENT ====== */
+.main {
+    flex: 1;
+    margin-left: var(--sidebar-w);
+    padding: 30px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.topbar .user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.topbar img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid var(--primary);
+}
+
+/* ====== 4. STAT CARDS ====== */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card h3 {
+    font-size: 0.85rem;
+    color: var(--gray);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stat-card p {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+/* ====== 5. TABLE SECTION ====== */
+.table-section {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.table-section h2 {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+    padding: 15px;
+    color: var(--gray);
+    font-size: 0.85rem;
+    border-bottom: 1px solid #edf2f7;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #edf2f7;
+    font-size: 0.95rem;
+}
+
+/* Status Badges */
+.status {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.status.active {
+    background: #d1fae5;
+    color: var(--success);
+}
+
+.status.draft {
+    background: #fef3c7;
+    color: var(--warning);
+}
+
+/* Actions */
+td a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+    margin-right: 15px;
+    font-size: 0.9rem;
+}
+
+td a:hover {
+    text-decoration: underline;
+}
+
+/* ====== 6. RESPONSIVE ====== */
+@media (max-width: 992px) {
+    .sidebar {
+        left: -100%;
+        transition: 0.4s;
+    }
+
+    .sidebar.active {
+        left: 0;
+    }
+
+    .main {
+        margin-left: 0;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+}

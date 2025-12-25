@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Confirmation | EventHub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../styling/confirmation.css">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="confirmation-wrapper fade-in">
+
+        <section class="confirmation-card success" id="confirmationCard">
+
+            <div class="icon">✅</div>
+
+            <h1 id="title">Payment Successful!</h1>
+            <p class="subtitle" id="subtitle">
+                Your ticket has been successfully generated.
+            </p>
+
+            <!-- DETAILS -->
+            <div class="details">
+                <div>
+                    <span>Event</span>
+                    <strong id="eventName">Tech Conference 2025</strong>
+                </div>
+                <div>
+                    <span>Attendee</span>
+                    <strong id="attendeeName">John Doe</strong>
+                </div>
+                <div>
+                    <span>Ticket ID</span>
+                    <strong id="ticketId">EVT-9281-XY</strong>
+                </div>
+                <div>
+                    <span>Date</span>
+                    <strong id="eventDate">June 20, 2025</strong>
+                </div>
+                <div>
+                    <span>Payment Status</span>
+                    <strong class="status success" id="paymentStatus">Completed</strong>
+                </div>
+            </div>
+
+            <!-- ACTIONS -->
+            <div class="actions">
+                <button id="downloadBtn">Download Ticket</button>
+                <a href="user-dashboard.html" class="secondary">Go to Dashboard</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="../javascript/confirmation.js"></script>
+    <script src="../javascript/auth.js"></script>
+    
+</body>
+
+</html>

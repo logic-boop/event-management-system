@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Manage Organizers | EventHub Admin</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../styling/manage-organizers.css" />
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <h2 class="brand">EventHub</h2>
+        <nav>
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="manage-users.html">Manage Users</a>
+            <a href="manage-organizers.html" class="active">Manage Organizers</a>
+            <a href="manage-events.html">Manage Events</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="logout.html" class="logout">Logout</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <button id="menuBtn" class="menu-btn">☰</button>
+            <h1>Manage Organizers</h1>
+            <span class="admin-badge">Admin</span>
+        </header>
+
+        <!-- SUMMARY CARDS -->
+        <section class="summary">
+            <div class="card">
+                <h3>Total Organizers</h3>
+                <p data-count="180">0</p>
+            </div>
+            <div class="card">
+                <h3>Verified</h3>
+                <p data-count="145">0</p>
+            </div>
+            <div class="card">
+                <h3>Pending Approval</h3>
+                <p data-count="35">0</p>
+            </div>
+        </section>
+
+        <!-- FILTERS -->
+        <section class="filters">
+            <input type="text" id="searchOrganizer" placeholder="Search organizers..." />
+            <select id="statusFilter">
+                <option value="all">All Status</option>
+                <option value="verified">Verified</option>
+                <option value="pending">Pending</option>
+                <option value="suspended">Suspended</option>
+            </select>
+        </section>
+
+        <!-- ORGANIZERS TABLE -->
+        <section class="table-section fade-in">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Organizer</th>
+                        <th>Email</th>
+                        <th>Company</th>
+                        <th>Status</th>
+                        <th>Events Created</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="organizerTable">
+                    <tr>
+                        <td class="user">
+                            <img src="https://via.placeholder.com/40">
+                            <span>Bright Events</span>
+                        </td>
+                        <td>contact@brightevents.com</td>
+                        <td>Bright Events Ltd</td>
+                        <td class="verified">Verified</td>
+                        <td>24</td>
+                        <td>
+                            <button class="approve">Approve</button>
+                            <button class="suspend">Suspend</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="user">
+                            <img src="https://via.placeholder.com/40">
+                            <span>Elite Planners</span>
+                        </td>
+                        <td>info@eliteplanners.com</td>
+                        <td>Elite Planners</td>
+                        <td class="pending">Pending</td>
+                        <td>3</td>
+                        <td>
+                            <button class="approve">Approve</button>
+                            <button class="reject">Reject</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <!-- JS -->
+    <script src="../javascript/manage-organizers.js"></script>
+</body>
+
+</html>

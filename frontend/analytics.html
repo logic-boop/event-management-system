@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Analytics & Reports | EventHub Admin</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../styling/analytics.css" />
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <h2 class="brand">EventHub</h2>
+        <nav>
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="manage-users.html">Manage Users</a>
+            <a href="manage-organizers.html">Manage Organizers</a>
+            <a href="manage-events.html">Manage Events</a>
+            <a href="analytics.html" class="active">Analytics</a>
+            <a href="logout.html" class="logout">Logout</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <button class="menu-btn" id="menuBtn">☰</button>
+            <h1>Analytics & Reports</h1>
+            <span class="admin-badge">Admin</span>
+        </header>
+
+        <!-- METRICS -->
+        <section class="metrics">
+            <div class="metric-card">
+                <h3>Total Revenue</h3>
+                <p data-count="2500000">₦0</p>
+            </div>
+            <div class="metric-card">
+                <h3>Tickets Sold</h3>
+                <p data-count="18540">0</p>
+            </div>
+            <div class="metric-card">
+                <h3>Active Events</h3>
+                <p data-count="312">0</p>
+            </div>
+            <div class="metric-card">
+                <h3>New Users (30 days)</h3>
+                <p data-count="820">0</p>
+            </div>
+        </section>
+
+        <!-- CHARTS -->
+        <section class="charts">
+            <div class="chart-card">
+                <h3>Monthly Revenue</h3>
+                <canvas id="revenueChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Event Status Distribution</h3>
+                <canvas id="statusChart"></canvas>
+            </div>
+        </section>
+
+        <!-- REPORTS -->
+        <section class="reports fade-in">
+            <h2>Generate Reports</h2>
+            <div class="report-actions">
+                <button>Download Revenue Report</button>
+                <button>Download User Growth</button>
+                <button>Download Event Performance</button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Chart JS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- JS -->
+    <script src="../javascript/analytics.js"></script>
+</body>
+
+</html>

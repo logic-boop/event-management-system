@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scanner Pro | Eventify</title>
+    <link rel="stylesheet" href="../styling/ticket-scanner.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="scanner-page">
+
+    <header class="scanner-header">
+        <a href="organizer-dashboard.html" class="back-link">← Dashboard</a>
+        <h1 class="brand-text">Event<span>ify</span> Scanner</h1>
+    </header>
+
+    <main class="scanner-layout">
+        <div class="main-column">
+            <section id="scannerView" class="card active-view">
+                <div class="camera-box">
+                    <div class="laser"></div>
+                    <div class="corners"></div>
+                    <p>Ready to Scan</p>
+                </div>
+
+                <div class="input-area">
+                    <input type="text" id="ticketId" placeholder="Manual Ticket ID" spellcheck="false">
+                    <button id="checkBtn">Validate</button>
+                </div>
+            </section>
+
+            <section id="resultView" class="card hidden-view">
+                <div id="statusIndicator" class="status-circle"></div>
+                <h2 id="resultMsg">Access Granted</h2>
+                <div class="details">
+                    <p>Name: <span id="resName">--</span></p>
+                    <p>Type: <span id="resTier">--</span></p>
+                </div>
+                <button id="resetBtn" class="primary-pink">Continue Scanning</button>
+            </section>
+        </div>
+
+        <aside class="history-column">
+            <div class="card history-card">
+                <h3>Recent Activity</h3>
+                <ul id="historyList">
+                    <li class="empty-msg">No scans yet</li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <audio id="sndOk" src="https://assets.mixkit.co/active_storage/sfx/2000/2000-preview.mp3"></audio>
+    <audio id="sndError" src="https://assets.mixkit.co/active_storage/sfx/2003/2003-preview.mp3"></audio>
+
+    <script src="../javascript/ticket-scanner.js"></script>
+</body>
+
+</html>

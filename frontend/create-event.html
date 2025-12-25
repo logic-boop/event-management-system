@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Create Event | EventSys</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../styling/create-event.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <div class="container header-flex">
+            <h1 class="logo">EventSys</h1>
+
+            <nav class="nav" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="events.html">Events</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html" class="btn-outline">Login</a>
+            </nav>
+
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <div class="container fade-in">
+            <h2>Create a New Event</h2>
+            <p>Fill in the details below to publish your event to attendees.</p>
+        </div>
+    </section>
+
+    <!-- ================= CREATE EVENT FORM ================= -->
+    <section class="create-event">
+        <div class="container fade-in">
+            <form id="eventForm">
+
+                <div class="form-group">
+                    <label for="title">Event Title</label>
+                    <input type="text" id="title" placeholder="Enter event title" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category" required>
+                        <option value="">Select category</option>
+                        <option value="tech">Technology</option>
+                        <option value="music">Music</option>
+                        <option value="business">Business</option>
+                        <option value="sports">Sports</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Event Date</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Event Time</label>
+                    <input type="time" id="time" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="venue">Venue</label>
+                    <input type="text" id="venue" placeholder="Enter venue location" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="price">Ticket Price (₦)</label>
+                    <input type="number" id="price" placeholder="Enter ticket price" min="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Event Description</label>
+                    <textarea id="description" placeholder="Write a detailed description" rows="6" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="banner">Event Banner</label>
+                    <input type="file" id="banner" accept="image/*" required>
+                </div>
+
+                <button type="submit" class="btn-primary">Publish Event</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-flex">
+            <p>© 2025 EventSys. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="events.html">Events</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../javascript/create-event.js"></script>
+</body>
+
+</html>

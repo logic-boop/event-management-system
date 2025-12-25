@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tickets | Eventify</title>
+    <link rel="stylesheet" href="../styling/user-dashboard.css">
+    <link rel="stylesheet" href="../styling/my-tickets.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="dashboard-body">
+
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h2 class="logo">Event<span>ify</span></h2>
+        </div>
+        <nav class="side-nav">
+            <a href="user-dashboard.html" class="nav-item">Dashboard</a>
+            <a href="events.html" class="nav-item">Browse Events</a>
+            <a href="my-tickets.html" class="nav-item active">My Tickets</a>
+            <a href="profile.html" class="nav-item">Profile Settings</a>
+            <div class="nav-divider"></div>
+            <a href="#" id="logoutBtn" class="nav-item logout">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-view">
+        <header class="view-header">
+            <h1>My Digital Tickets</h1>
+            <p>Show these at the entrance of your events.</p>
+        </header>
+
+        <div class="tickets-grid" id="ticketsGrid">
+        </div>
+    </main>
+
+    <div id="ticketModal" class="modal hidden">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">&times;</button>
+            <div class="qr-container">
+                <div id="qrcode"></div>
+                <p class="ticket-id" id="modalTicketId">#EVT-0000</p>
+            </div>
+            <div class="modal-info">
+                <h2 id="modalEventName">Event Name</h2>
+                <p id="modalEventDate">Date and Time</p>
+                <div class="badge" id="modalTicketTier">General Admission</div>
+            </div>
+            <button class="download-btn" onclick="window.print()">Download PDF</button>
+        </div>
+    </div>
+
+    <script src="../javascript/my-tickets.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Organizer Dashboard | EventHub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../styling/organizer-dashboard.css" />
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <h2 class="brand">EventHub</h2>
+        <nav class="side-nav">
+            <a href="organizer-dashboard.html" class="active">Dashboard</a>
+            <a href="create-event.html">Create Event</a>
+            <a href="events.html">My Events</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="logout.html" class="logout">Logout</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+        <!-- TOP BAR -->
+        <header class="topbar">
+            <button class="menu-btn" id="menuBtn">☰</button>
+            <h1>Organizer Dashboard</h1>
+            <div class="user">
+                <span>Welcome, Organizer</span>
+                <img src="https://via.placeholder.com/40" alt="Profile">
+            </div>
+        </header>
+
+        <!-- STATS -->
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Total Events</h3>
+                <p data-count="12">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Tickets Sold</h3>
+                <p data-count="840">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Revenue (₦)</h3>
+                <p data-count="420000">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Upcoming Events</h3>
+                <p data-count="4">0</p>
+            </div>
+        </section>
+
+        <!-- EVENTS TABLE -->
+        <section class="table-section fade-in">
+            <h2>My Events</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Event</th>
+                        <th>Date</th>
+                        <th>Tickets</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Tech Innovators Conference</td>
+                        <td>Mar 20, 2025</td>
+                        <td>320 / 500</td>
+                        <td><span class="status active">Active</span></td>
+                        <td>
+                            <a href="event-details.html">View</a>
+                            <a href="create-event.html">Edit</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Startup Meetup</td>
+                        <td>Apr 12, 2025</td>
+                        <td>150 / 200</td>
+                        <td><span class="status draft">Draft</span></td>
+                        <td>
+                            <a href="event-details.html">View</a>
+                            <a href="create-event.html">Edit</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <!-- JS -->
+    <script src="../javascript/organizer-dashboard.js"></script>
+</body>
+
+</html>

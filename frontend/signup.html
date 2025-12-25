@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | Eventify</title>
+    <link rel="stylesheet" href="../styling/auth.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="auth-page">
+
+    <main class="auth-wrapper">
+        <section class="auth-card">
+            <header>
+                <h1>Create Account</h1>
+                <p class="subtitle">Join the Eventify community today</p>
+            </header>
+
+            <form id="signupForm" novalidate>
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Email Address" required>
+                </div>
+
+                <div class="input-group">
+                    <div class="password-wrapper">
+                        <input type="password" id="password" placeholder="Password" required>
+                        <button type="button" id="togglePassword" class="toggle-link">Show</button>
+                    </div>
+                </div>
+
+                <button type="submit" id="submitBtn" class="primary-btn">Sign Up</button>
+
+                <div id="errorMsg" class="error-box"></div>
+            </form>
+
+            <footer class="auth-footer">
+                <p>Already have an account? <a href="login.html">Login</a></p>
+            </footer>
+        </section>
+    </main>
+
+    <script src="../javascript/signup.js"></script>
+</body>
+
+</html>

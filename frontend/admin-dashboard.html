@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard | EventHub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../styling/admin-dashboard.css">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header-flex">
+      <div class="logo">EventHub Admin</div>
+      <nav class="nav" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="admin-dashboard.html" class="nav-link active">Dashboard</a>
+        <a href="manage-events.html" class="nav-link">Events</a>
+        <a href="manage-users.html" class="nav-link">Users</a>
+        <a href="analytics.html" class="nav-link">Analytics</a>
+        <a href="settings.html" class="nav-link">Settings</a>
+        <a href="logout.html" class="btn-outline">Logout</a>
+      </nav>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- DASHBOARD HERO -->
+  <section class="dashboard-hero">
+    <div class="container fade-in">
+      <h1>Welcome, Admin!</h1>
+      <p>Overview of your platform activity and management tools.</p>
+    </div>
+  </section>
+
+  <!-- DASHBOARD CARDS -->
+  <section class="dashboard-cards container">
+    <div class="card fade-in">
+      <h3>Events</h3>
+      <p>450 Active</p>
+    </div>
+    <div class="card fade-in">
+      <h3>Users</h3>
+      <p>12,300 Registered</p>
+    </div>
+    <div class="card fade-in">
+      <h3>Tickets Sold</h3>
+      <p>50,000</p>
+    </div>
+    <div class="card fade-in">
+      <h3>Revenue</h3>
+      <p>$120,000</p>
+    </div>
+  </section>
+
+  <!-- DASHBOARD TABLE -->
+  <section class="dashboard-table container fade-in">
+    <h2>Recent Events</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Event Name</th>
+          <th>Date</th>
+          <th>Attendees</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Music Fest 2025</td>
+          <td>Jan 12, 2025</td>
+          <td>1,500</td>
+          <td>Active</td>
+        </tr>
+        <tr>
+          <td>Startup Meetup</td>
+          <td>Feb 20, 2025</td>
+          <td>300</td>
+          <td>Upcoming</td>
+        </tr>
+        <tr>
+          <td>Art Exhibition</td>
+          <td>Mar 05, 2025</td>
+          <td>450</td>
+          <td>Active</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 EventHub. All rights reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="../javascript/admin-dashboard.js"></script>
+</body>
+
+</html>
